@@ -1,0 +1,26 @@
+body {
+	BACKGROUND-COLOR: #fafafa
+}
+h3 {
+	COLOR: #708090;
+	BACKGROUND-COLOR: #d2e5f8;
+	font-size: 20px
+}
+h4 {
+	color: green
+}
+h6 {
+	color: #FF6600
+}
+p {
+	COLOR: #404040
+}
+.setting {
+	color: #FF6600;
+}
+.item {
+	color: blue
+}
+li {
+	line-height: 20px;
+}

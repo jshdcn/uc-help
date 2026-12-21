@@ -1,0 +1,30 @@
+body {
+	BACKGROUND-COLOR: #fafafa
+}
+h3 {
+	COLOR: #708090;
+	BACKGROUND-COLOR: #d2e5f8;
+	font-size:20px
+}
+h4 {
+	color: green
+}
+p {
+	COLOR: #404040
+}
+div {
+	COLOR: #404040
+}
+.item {
+	color: blue
+}
+.lower-alpha {
+	list-style-type: lower-alpha;
+	color: #FF6400
+}
+li {
+	line-height: 20px;
+}
+li b {
+	color:#ff6400;
+}

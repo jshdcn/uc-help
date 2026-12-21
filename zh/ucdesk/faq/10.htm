@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML Basic 1.1//EN" "http://www.w3.org/TR/xhtml-basic/xhtml-basic11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<title>安装最新版浏览器打开UC桌面旧数据格式时，会提示数据格式不兼容</title>
+<link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+<h2>安装最新版浏览器打开UC桌面旧数据格式时，会提示数据格式不兼容？</h2>
+<p>UC桌面服务发布数据格式是根据浏览器的版本号而判断，当安装的浏览器版本号高于或等于7.1.0.42时则下发新数据格式。</p>
+<p>解决方法：<ol>
+<li>请在安装盘符下查看/system/data/ucwebconfig该目录是否存在，如果存在查看该目录下ucweb_20030F4_info.ini类似文件是否存在，该文件里保存的是UC浏览器版本号。</li>
+<li>如果该目录不存在，可以卸载掉重装浏览器，保证上述版本号文件存在，且版本号值与浏览器一致。</li>
+<li>如果上述版本号文件存在，且ucweb_20030F4_info.ini文件中包含的版本号与浏览器一致，如7.4.0.56，则引导用户删除桌面所有资讯，再次更新，之后更新到的资讯就可以正常打开。</li>
+</ol></p>
+</body>
+
+
+</html>
