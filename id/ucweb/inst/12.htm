@@ -8,7 +8,7 @@
 
 <body>
 <h2>Mengapa setiap koneksi harus diinisialisasi?</h2>
-<p>Saat perangkat lunak dijalankan dan terhubung pertama kali, ia mendeteksi dan menyesuaikan metode koneksi serta melakukan pembaruan bertahap halaman utama dinamis, membutuhkan sedikit waktu.</span></p>
+<p>Saat perangkat lunak dijalankan dan terhubung pertama kali, ia mendeteksi dan menyesuaikan metode koneksi serta melakukan pembaruan bertahap halaman utama dinamis, membutuhkan sedikit waktu.</p>
 <p>Namun jika waktu terlalu lama, itu adalah anomali; kondisi ini lebih mudah terjadi pada versi rendah seperti Java.</p>
 <p>Setelah koneksi normal, UC Browser menyimpan sebagian data halaman di area memori khusus ponsel, yaitu <a href="https://en.wikipedia.org/wiki/Record_Management_System">RMS</a> di mana saat perangkat lunak dijalankan berikutnya, data ini dibaca langsung dari RMS lokal sehingga startup lebih cepat. Ketika RMS ponsel terlalu sedikit untuk menyimpan seluruh data halaman sekaligus, terjadi luapan data sehingga penyimpanan gagal; oleh karena itu setiap kali dijalankan harus menginisialisasi dan memuat ulang data halaman yang diperlukan. Solusinya: pasang versi memori rendah. Jika perlu bantuan, hubungi staf dukungan kami. ^_^</p>
 
