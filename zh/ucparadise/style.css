@@ -1,9 +1,9 @@
 body {
-	BACKGROUND-COLOR: #fafafa
+	BACKGROUND-COLOR: #FAFAFA
 }
 h3 {
-	COLOR: #708090;
-	BACKGROUND-COLOR: #d2e5f8;
+	COLOR: slategray;
+	BACKGROUND-COLOR: #D2E5F8;
 	font-size:20px
 }
 h4 {
@@ -26,5 +26,5 @@ li {
 	line-height: 20px;
 }
 li b {
-	color:#ff6400;
+	color:#FF6400;
 }
