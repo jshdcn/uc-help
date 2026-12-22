@@ -13,3 +13,9 @@ UC Help Center
 
 Ayuda de UC
 - Ayuda de UC Browser
+
+Центр помощи UC
+- Справка UC Browser
+
+Trung tâm trợ giúp UC
+- Trợ giúp UC Browser
