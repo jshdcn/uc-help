@@ -14,6 +14,9 @@
 [Ayuda de UC](es/center.htm)
 - [Ayuda de UC Browser](es/ucweb/uc_browser.htm)
 
+[Pusat Bantuan UC](id/center.htm)
+- [Bantuan UC Browser](id/ucweb/uc_browser.htm)
+
 [Центр помощи UC](ru/center.htm)
 - [Справка UC Browser](ru/ucweb/uc_browser.htm)
 
